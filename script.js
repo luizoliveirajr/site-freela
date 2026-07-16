@@ -71,7 +71,7 @@ document.addEventListener("DOMContentLoaded", () => {
         let finalWidth = "174px";
 
         if (tablet) finalWidth = "220px";
-        if (mobile) finalWidth = "250px";
+        if (mobile) finalWidth = "150px";
 
         gsap.delayedCall(1, () => {
 
